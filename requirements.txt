@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+tensorflow
+Pillow
+requests
+python-multipart
+sqlalchemy
+pymysql
+python-jose
+passlib
+bcrypt
+python-dotenv
+pyjwt
+pydantic-settings
